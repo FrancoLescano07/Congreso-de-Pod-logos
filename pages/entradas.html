@@ -59,29 +59,32 @@
 
 
 <main>
-<!-- ==========================================
-     1. CABECERA HERO AZUL MARINO
-     ========================================== -->
-<section class="py-5 text-white" style="background-color: #17233c;">
-  <div class="container py-lg-2 text-center">
-    <span class="badge rounded-pill px-3 py-2 text-uppercase fw-semibold mb-3"
-          style="background-color: rgba(224, 180, 34, 0.2); color: #e0b422; font-size: 0.75rem; letter-spacing: 1px;">
-      <i class="bi bi-ticket-perforated-fill me-1"></i> Lote 1 Disponible
-    </span>
-    <h1 class="h2 fw-bold mb-2 text-white">Asegurá tu lugar en el Congreso</h1>
-    <p class="mx-auto mb-0" style="max-width: 600px; color: rgba(255, 255, 255, 0.8);">
-      Seleccioná tu categoría correspondiente para acceder directamente al enlace de pago.
-    </p>
-  </div>
-</section>
 
-<!-- ==========================================
-     2. TICKET Y TARJETAS DE INSCRIPCIÓN
-     ========================================== -->
+<style>
+  .btn-compra-anim {
+    background-color: #e0b422;
+    color: #17233c;
+    transition: transform 0.25s ease, box-shadow 0.25s ease, background-color 0.25s ease;
+  }
+  .btn-compra-anim:hover {
+    background-color: #eab308;
+    color: #17233c;
+    transform: translateY(-3px) scale(1.02);
+    box-shadow: 0 8px 18px rgba(224, 180, 34, 0.35);
+  }
+  .btn-compra-anim i {
+    display: inline-block;
+    transition: transform 0.25s ease;
+  }
+  .btn-compra-anim:hover i {
+    transform: translateX(4px);
+  }
+</style>
+
 <section id="inscripciones" class="py-5 border-bottom" style="background-color: #f8f9fa;">
   <div class="container py-lg-2">
 
-   <!-- Ticket Banner acotado y centrado -->
+    <!-- Ticket Banner acotado y centrado -->
     <div class="mx-auto mb-3" style="max-width: 680px;">
       <img src="../img/banner-entradas.png" 
            alt="Congreso Internacional de Podología 2027 - Pase Personal" 
@@ -112,13 +115,16 @@
             <i class="bi bi-patch-check-fill fs-4"></i>
           </div>
           <h5 class="fw-bold mb-2" style="color: #17233c;">Profesional Matriculado</h5>
-          <p class="small text-muted mb-4">
+          <p class="small text-muted mb-3">
             Si sos profesional matriculado, comprá tu entrada acá:
           </p>
-          <a href=""
+          <div class="fs-3 fw-bold mb-4" style="color: #17233c;">
+            $250.000
+          </div>
+          <a href="https://forms.gle/wVqJ42t4JTEBZoko7"
+             target="_blank"
              rel="noopener noreferrer"
-             class="btn fw-bold w-100 py-2 rounded-3 mt-auto"
-             style="background-color: #e0b422; color: #17233c;">
+             class="btn btn-compra-anim fw-bold w-100 py-2 rounded-3 mt-auto">
             Comprá acá <i class="bi bi-arrow-right-short ms-1"></i>
           </a>
         </div>
@@ -132,14 +138,16 @@
             <i class="bi bi-mortarboard-fill fs-4"></i>
           </div>
           <h5 class="fw-bold mb-2" style="color: #17233c;">Estudiante</h5>
-          <p class="small text-muted mb-4">
+          <p class="small text-muted mb-3">
             Si sos estudiante de podología, comprá tu entrada acá:
           </p>
-          <a href=""
+          <div class="fs-3 fw-bold mb-4" style="color: #17233c;">
+            $225.000
+          </div>
+          <a href="https://forms.gle/wVqJ42t4JTEBZoko7"
              target="_blank"
              rel="noopener noreferrer"
-             class="btn fw-bold w-100 py-2 rounded-3 mt-auto"
-             style="background-color: #e0b422; color: #17233c;">
+             class="btn btn-compra-anim fw-bold w-100 py-2 rounded-3 mt-auto">
             Comprá acá <i class="bi bi-arrow-right-short ms-1"></i>
           </a>
         </div>
@@ -153,14 +161,16 @@
             <i class="bi bi-person-badge-fill fs-4"></i>
           </div>
           <h5 class="fw-bold mb-2" style="color: #17233c;">Profesional No Matriculado</h5>
-          <p class="small text-muted mb-4">
+          <p class="small text-muted mb-3">
             Si sos profesional no matriculado, comprá tu entrada acá:
           </p>
-          <a href=""
+          <div class="fs-3 fw-bold mb-4" style="color: #17233c;">
+            $280.000
+          </div>
+          <a href="https://forms.gle/wVqJ42t4JTEBZoko7"
              target="_blank"
              rel="noopener noreferrer"
-             class="btn fw-bold w-100 py-2 rounded-3 mt-auto"
-             style="background-color: #e0b422; color: #17233c;">
+             class="btn btn-compra-anim fw-bold w-100 py-2 rounded-3 mt-auto">
             Comprá acá <i class="bi bi-arrow-right-short ms-1"></i>
           </a>
         </div>
@@ -174,14 +184,16 @@
             <i class="bi bi-globe-americas fs-4"></i>
           </div>
           <h5 class="fw-bold mb-2" style="color: #17233c;">Extranjero</h5>
-          <p class="small text-muted mb-4">
+          <p class="small text-muted mb-3">
             Si sos participante extranjero, comprá tu entrada acá:
           </p>
-          <a href=""
+          <div class="fs-3 fw-bold mb-4" style="color: #17233c;">
+            $480.000
+          </div>
+          <a href="https://forms.gle/wVqJ42t4JTEBZoko7"
              target="_blank"
              rel="noopener noreferrer"
-             class="btn fw-bold w-100 py-2 rounded-3 mt-auto"
-             style="background-color: #e0b422; color: #17233c;">
+             class="btn btn-compra-anim fw-bold w-100 py-2 rounded-3 mt-auto">
             Comprá acá <i class="bi bi-arrow-right-short ms-1"></i>
           </a>
         </div>
@@ -191,6 +203,7 @@
 
   </div>
 </section>
+
 </main>
 
 

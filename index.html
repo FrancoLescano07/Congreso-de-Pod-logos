@@ -115,7 +115,28 @@
 
 </div>
 
- <!-- ==========================================
+<style>
+  .btn-compra-anim {
+    background-color: #e0b422;
+    color: #17233c;
+    transition: transform 0.25s ease, box-shadow 0.25s ease, background-color 0.25s ease;
+  }
+  .btn-compra-anim:hover {
+    background-color: #eab308;
+    color: #17233c;
+    transform: translateY(-3px) scale(1.02);
+    box-shadow: 0 8px 18px rgba(224, 180, 34, 0.35);
+  }
+  .btn-compra-anim i {
+    display: inline-block;
+    transition: transform 0.25s ease;
+  }
+  .btn-compra-anim:hover i {
+    transform: translateX(4px);
+  }
+</style>
+
+<!-- ==========================================
      SECCIÓN INSCRIPCIONES / LOTE 1 (INICIO)
      ========================================== -->
 <section id="entradas-inicio" class="py-5 border-bottom" style="background-color: #f8f9fa;">
@@ -144,8 +165,7 @@
 
         <div class="d-flex flex-column flex-sm-row gap-3 justify-content-center justify-content-md-start">
           <a href="pages/entradas.html" 
-             class="btn fw-bold px-4 py-3 rounded-3 shadow-sm"
-             style="background-color: #e0b422; color: #17233c;">
+             class="btn btn-compra-anim fw-bold px-4 py-3 rounded-3 shadow-sm">
             Conseguí tu entrada acá <i class="bi bi-arrow-right-short ms-1 fs-5 align-middle"></i>
           </a>
         </div>
@@ -154,8 +174,6 @@
     </div>
   </div>
 </section>
-
-
 
   <!-- BLOQUE: POR QUÉ ESTE CONGRESO ES DIFERENTE -->
 <section class="section-diferente py-5">
